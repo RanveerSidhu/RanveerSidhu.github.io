@@ -5,12 +5,12 @@
 <style>body{font:16px/1.6 system-ui,sans-serif;max-width:46rem;margin:0 auto;padding:1rem}a{color:#0b57d0}code{background:#eee;padding:0 .2em;border-radius:3px}</style>
 </head><body>
 <h1>Privacy Policy - SpendTrail</h1>
-<p><em>Last updated: 2026-12-05</em></p>
+<p><em>Last updated: 2026-12-07</em></p>
 <p>SpendTrail ("the app") is an expense tracker for Android. This policy applies to the app <code>com.ranveersidhu.spendtrail</code>.</p>
 <p>Publisher: Ranveer Singh Sidhu - Contact: dev.ranveersinghsidhu@gmail.com - Policy URL: https://ranveersidhu.github.io/spendtrail/privacy.html</p>
 <h2>The short version</h2>
 <ul>
-<li><strong>SpendTrail works entirely on your phone.</strong> It has no internet permission, so it cannot send anything anywhere.</li>
+<li><strong>SpendTrail works on your phone.</strong> Your transactions, cards and settings never leave it. The only thing the app uses the internet for is downloading a public list of credit-card reward rules (see "Card rewards catalog"); that request contains none of your data.</li>
 <li>We do not collect, receive, store, sell or share any of your data.</li>
 <li>No accounts, ads, analytics or crash reporting.</li>
 </ul>
@@ -28,15 +28,17 @@
 <p>Optional Pro features are sold through Google Play. Google Play handles the payment and your payment details under
 <a href="https://policies.google.com/privacy">Google's privacy policy</a>; we never see them. The app asks the Google Play
 app on your phone whether you own Pro, and stores only "Pro active: yes/no" in its encrypted storage so Pro also works
-offline. The app itself still has no internet permission and sends nothing to us. Google Play tells us, as the seller,
+offline. The app itself sends nothing to us. Google Play tells us, as the seller,
 about orders (for example the order ID, price and country) the same way it does for every Play app.</p>
 <h2>Alerts</h2>
 <p>Spending-limit and bill-due alerts are notifications created on your device from data on your device. Android asks
 your permission before the app can show them.</p>
 <h2>Backups and exports you create</h2>
-<p>You can export an encrypted backup file (protected by a password you choose), a CSV or PDF list of your transactions (not encrypted: keep it somewhere safe), or an anonymised list of unparsed messages. These are saved only where <em>you</em> choose, using Android's file picker. We never receive them. With Pro you can also turn on <strong>scheduled backup</strong>: the app writes the same password-encrypted backup daily or weekly to one file or folder you pick (for example Google Drive, which then syncs it under Google's terms; the app has no internet permission and does not upload anything itself). Only encrypted backups are written. The backup password is stored on your device in the app's encrypted storage (protected by the Android Keystore) so scheduled runs can use it; turning scheduled backup off deletes it. If you share these files yourself, the privacy policy of wherever you send them applies.</p>
+<p>You can export an encrypted backup file (protected by a password you choose), a CSV or PDF list of your transactions (not encrypted: keep it somewhere safe), or an anonymised list of unparsed messages. These are saved only where <em>you</em> choose, using Android's file picker. We never receive them. With Pro you can also turn on <strong>scheduled backup</strong>: the app writes the same password-encrypted backup daily or weekly to one file or folder you pick (for example Google Drive, which then syncs it under Google's terms; the app does not upload anything itself). Only encrypted backups are written. The backup password is stored on your device in the app's encrypted storage (protected by the Android Keystore) so scheduled runs can use it; turning scheduled backup off deletes it. If you share these files yourself, the privacy policy of wherever you send them applies.</p>
 <h2>Security</h2>
-<p>Optional app lock with fingerprint, device screen lock or app PIN. Optional hiding of app content from screenshots and the recent-apps screen. No data leaves the device, because the app has no network access.</p>
+<p>Optional app lock with fingerprint, device screen lock or app PIN. Optional hiding of app content from screenshots and the recent-apps screen. Your data does not leave the device: the app's only network request is the catalog download below, and it carries no user data.</p>
+<h2>Card rewards catalog (internet use)</h2>
+<p>The app has the internet permission for one purpose: to download a public file of credit-card reward rules (<code>https://ranveersidhu.github.io/spendtrail/cards.json</code>, hosted on GitHub Pages) about once a week, and only after you have saved at least one card. The request is a plain HTTPS download with a generic app name; it carries no account, device identifier, card, transaction or other personal data. GitHub, as the host, can see the connection (such as your IP address) under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>; we do not receive it. A copy is bundled in the app, so it works offline. Cards you add to the Card advisor store only the bank, the last 4 digits, the card type and limits you type; never the full number, CVV or expiry. Scanning a UPI QR code uses Google's code scanner module on your phone; this app does not get camera access and the scanned text stays on the device.</p>
 <h2>Deleting your data</h2>
 <p>Delete individual entries in the app, or uninstall the app (or clear its storage in Android settings) to remove everything permanently. Backup files you exported stay wherever you saved them until you delete them. We hold no data about you, so there is nothing for us to export or delete.</p>
 <h2>Children</h2>

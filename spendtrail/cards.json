@@ -1,0 +1,716 @@
+{
+ "schema": 1,
+ "version": 2,
+ "updated": "2026-12-07",
+ "currency": "INR",
+ "_doc": "Rates are checked against bank pages where noted. lastVerified = date when ALL core terms (rates, caps, fee, waiver, exclusions) were confirmed on the bank's own page; 'unverified-draft' = partially checked or not confirmed (see docs/cards-verification.md). Money fields are rupees; rateBps = reward value as bps of spend (points converted to rupees). First matching rule wins; excluded* beat rules. caps.monthly/daily = max reward VALUE per statement cycle / day.",
+ "cards": [
+  {
+   "id": "hdfc-regalia-gold",
+   "bank": "HDFC Bank",
+   "name": "Regalia Gold",
+   "network": "Visa",
+   "color": "#004C8F",
+   "baseBps": 125,
+   "rules": [
+    {
+     "label": "5X points at Myntra, Nykaa, Marks & Spencer, Reliance Digital",
+     "rateBps": 625,
+     "merchants": [
+      "myntra",
+      "nykaa",
+      "marks & spencer",
+      "reliance digital"
+     ]
+    }
+   ],
+   "caps": {},
+   "excludedCategories": [
+    "Fuel",
+    "Bills"
+   ],
+   "excludedMcc": [
+    [
+     6540,
+     6540
+    ]
+   ],
+   "milestones": [],
+   "forexMarkupBps": 200,
+   "annualFee": 2500,
+   "feeWaiverSpend": 400000,
+   "rupayOnUpi": false,
+   "lastVerified": "unverified-draft",
+   "sourceUrl": "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card",
+   "fuel": {
+    "min": 400,
+    "max": 5000,
+    "surchargeBps": 100
+   }
+  },
+  {
+   "id": "hdfc-millennia",
+   "bank": "HDFC Bank",
+   "name": "Millennia",
+   "network": "Mastercard",
+   "color": "#004C8F",
+   "baseBps": 100,
+   "rules": [
+    {
+     "label": "5% on Amazon, Flipkart, Swiggy, Zomato, Myntra and more",
+     "rateBps": 500,
+     "merchants": [
+      "amazon",
+      "flipkart",
+      "swiggy",
+      "zomato",
+      "myntra",
+      "uber",
+      "bookmyshow",
+      "cult.fit",
+      "sony liv"
+     ],
+     "cap": "cashback5"
+    }
+   ],
+   "caps": {
+    "cashback5": {
+     "monthly": 1000
+    }
+   },
+   "excludedCategories": [
+    "Fuel",
+    "Bills"
+   ],
+   "excludedMcc": [
+    [
+     6540,
+     6540
+    ]
+   ],
+   "milestones": [],
+   "forexMarkupBps": 350,
+   "annualFee": 1000,
+   "feeWaiverSpend": 100000,
+   "rupayOnUpi": false,
+   "lastVerified": "unverified-draft",
+   "sourceUrl": "https://www.hdfc.bank.in/credit-cards/millennia-credit-card",
+   "fuel": {
+    "min": 400,
+    "max": 5000,
+    "surchargeBps": 100
+   }
+  },
+  {
+   "id": "hdfc-swiggy",
+   "bank": "HDFC Bank",
+   "name": "Swiggy",
+   "network": "Mastercard",
+   "color": "#FC8019",
+   "baseBps": 100,
+   "rules": [
+    {
+     "label": "10% on Swiggy",
+     "rateBps": 1000,
+     "merchants": [
+      "swiggy"
+     ],
+     "cap": "swiggy"
+    },
+    {
+     "label": "5% on online (Amazon, Flipkart, Myntra, Uber...)",
+     "rateBps": 500,
+     "merchants": [
+      "amazon",
+      "flipkart",
+      "myntra",
+      "uber",
+      "ola",
+      "bookmyshow",
+      "zomato"
+     ],
+     "cap": "online"
+    }
+   ],
+   "caps": {
+    "swiggy": {
+     "monthly": 1500
+    },
+    "online": {
+     "monthly": 1500
+    }
+   },
+   "excludedCategories": [
+    "Fuel",
+    "Bills"
+   ],
+   "excludedMcc": [
+    [
+     6540,
+     6540
+    ]
+   ],
+   "milestones": [],
+   "forexMarkupBps": 350,
+   "annualFee": 500,
+   "feeWaiverSpend": 200000,
+   "rupayOnUpi": false,
+   "lastVerified": "unverified-draft",
+   "sourceUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-hdfc-bank-credit-card",
+   "fuel": {
+    "min": 400,
+    "max": 5000,
+    "surchargeBps": 100
+   }
+  },
+  {
+   "id": "sbi-cashback",
+   "bank": "SBI Card",
+   "name": "Cashback",
+   "network": "Visa",
+   "color": "#1C4E9D",
+   "baseBps": 100,
+   "rules": [
+    {
+     "label": "5% on online spends",
+     "rateBps": 500,
+     "categories": [
+      "Shopping",
+      "Food",
+      "Entertainment",
+      "Travel"
+     ],
+     "cap": "online"
+    }
+   ],
+   "caps": {
+    "online": {
+     "monthly": 2000
+    }
+   },
+   "excludedCategories": [
+    "fuel",
+    "bills",
+    "transfers",
+    "entertainment"
+   ],
+   "excludedMcc": [
+    [
+     6540,
+     6540
+    ],
+    [
+     6513,
+     6513
+    ],
+    [
+     5944,
+     5944
+    ],
+    [
+     6300,
+     6300
+    ],
+    [
+     9399,
+     9399
+    ]
+   ],
+   "milestones": [],
+   "forexMarkupBps": 199,
+   "annualFee": 999,
+   "feeWaiverSpend": 200000,
+   "rupayOnUpi": false,
+   "lastVerified": "unverified-draft",
+   "sourceUrl": "https://www.sbicard.com/en/faq/cashback-sbi-card-faq.page"
+  },
+  {
+   "id": "sbi-elite",
+   "bank": "SBI Card",
+   "name": "Elite",
+   "network": "Visa",
+   "color": "#1C4E9D",
+   "baseBps": 50,
+   "rules": [
+    {
+     "label": "5X points on dining and groceries",
+     "rateBps": 250,
+     "categories": [
+      "Food",
+      "Groceries"
+     ],
+     "cap": "x5"
+    }
+   ],
+   "caps": {
+    "x5": {
+     "monthly": 2500
+    }
+   },
+   "excludedCategories": [
+    "Fuel",
+    "Bills"
+   ],
+   "excludedMcc": [
+    [
+     6540,
+     6540
+    ]
+   ],
+   "milestones": [
+    {
+     "spend": 300000,
+     "bonus": 2500,
+     "period": "year"
+    },
+    {
+     "spend": 400000,
+     "bonus": 2500,
+     "period": "year"
+    },
+    {
+     "spend": 500000,
+     "bonus": 3750,
+     "period": "year"
+    },
+    {
+     "spend": 800000,
+     "bonus": 3750,
+     "period": "year"
+    }
+   ],
+   "forexMarkupBps": 350,
+   "annualFee": 4999,
+   "feeWaiverSpend": 1000000,
+   "rupayOnUpi": false,
+   "lastVerified": "unverified-draft",
+   "sourceUrl": "https://www.sbicard.com/en/personal/credit-cards/sbi-card-elite.html",
+   "fuel": {
+    "min": 400,
+    "max": 5000,
+    "surchargeBps": 100
+   }
+  },
+  {
+   "id": "sbi-bpcl-octane",
+   "bank": "SBI Card",
+   "name": "BPCL Octane",
+   "network": "Visa",
+   "color": "#1C4E9D",
+   "baseBps": 25,
+   "rules": [
+    {
+     "label": "6.25% value back at BPCL (+1% surcharge waiver)",
+     "rateBps": 625,
+     "merchants": [
+      "bpcl"
+     ],
+     "cap": "bpcl"
+    }
+   ],
+   "caps": {
+    "bpcl": {
+     "monthly": 625
+    }
+   },
+   "excludedCategories": [
+    "Bills"
+   ],
+   "excludedMcc": [
+    [
+     6540,
+     6540
+    ]
+   ],
+   "milestones": [],
+   "forexMarkupBps": 350,
+   "annualFee": 1499,
+   "feeWaiverSpend": 200000,
+   "rupayOnUpi": false,
+   "lastVerified": "unverified-draft",
+   "sourceUrl": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card-octane.html",
+   "fuel": {
+    "min": 400,
+    "max": 4000,
+    "surchargeBps": 100
+   }
+  },
+  {
+   "id": "axis-ace",
+   "bank": "Axis Bank",
+   "name": "Ace",
+   "network": "Visa",
+   "color": "#97144D",
+   "baseBps": 150,
+   "rules": [
+    {
+     "label": "5% on bill pay, 4% on Swiggy/Zomato/Ola",
+     "rateBps": 400,
+     "merchants": [
+      "swiggy",
+      "zomato",
+      "ola"
+     ],
+     "cap": "partners"
+    },
+    {
+     "label": "5% on bill payments via Google Pay",
+     "rateBps": 500,
+     "categories": [
+      "Bills"
+     ],
+     "cap": "partners"
+    }
+   ],
+   "caps": {
+    "partners": {
+     "monthly": 500
+    }
+   },
+   "excludedCategories": [
+    "Fuel"
+   ],
+   "excludedMcc": [
+    [
+     6540,
+     6540
+    ]
+   ],
+   "milestones": [],
+   "forexMarkupBps": 350,
+   "annualFee": 499,
+   "feeWaiverSpend": 200000,
+   "rupayOnUpi": false,
+   "lastVerified": "unverified-draft",
+   "sourceUrl": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-ace-credit-card",
+   "fuel": {
+    "min": 400,
+    "max": 5000,
+    "surchargeBps": 100
+   }
+  },
+  {
+   "id": "axis-flipkart",
+   "bank": "Axis Bank",
+   "name": "Flipkart",
+   "network": "Mastercard",
+   "color": "#2874F0",
+   "baseBps": 100,
+   "rules": [
+    {
+     "label": "7.5% on Myntra (₹4,000 per quarter)",
+     "rateBps": 750,
+     "merchants": [
+      "myntra"
+     ],
+     "cap": "myntra"
+    },
+    {
+     "label": "5% on Flipkart, Cleartrip",
+     "rateBps": 500,
+     "merchants": [
+      "flipkart",
+      "cleartrip"
+     ],
+     "cap": "flipkart"
+    },
+    {
+     "label": "4% on Swiggy, Uber, PVR, cure.fit",
+     "rateBps": 400,
+     "merchants": [
+      "swiggy",
+      "uber",
+      "pvr",
+      "cure.fit"
+     ]
+    }
+   ],
+   "caps": {
+    "myntra": {
+     "monthly": 1333
+    },
+    "flipkart": {
+     "monthly": 4000
+    }
+   },
+   "excludedCategories": [
+    "Fuel",
+    "Bills"
+   ],
+   "excludedMcc": [
+    [
+     6540,
+     6540
+    ]
+   ],
+   "milestones": [],
+   "forexMarkupBps": 350,
+   "annualFee": 500,
+   "feeWaiverSpend": 350000,
+   "rupayOnUpi": false,
+   "lastVerified": "unverified-draft",
+   "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card",
+   "fuel": {
+    "min": 400,
+    "max": 5000,
+    "surchargeBps": 100
+   }
+  },
+  {
+   "id": "axis-magnus",
+   "bank": "Axis Bank",
+   "name": "Magnus",
+   "network": "Visa",
+   "color": "#97144D",
+   "baseBps": 120,
+   "rules": [],
+   "caps": {},
+   "excludedCategories": [
+    "Fuel",
+    "Bills"
+   ],
+   "excludedMcc": [
+    [
+     6540,
+     6540
+    ]
+   ],
+   "milestones": [],
+   "forexMarkupBps": 200,
+   "annualFee": 12500,
+   "feeWaiverSpend": 2500000,
+   "rupayOnUpi": false,
+   "lastVerified": "unverified-draft",
+   "sourceUrl": "https://www.axis.bank.in/cards/credit-card/axis-bank-magnus-credit-card",
+   "fuel": {
+    "min": 400,
+    "max": 5000,
+    "surchargeBps": 100
+   }
+  },
+  {
+   "id": "icici-amazon-pay",
+   "bank": "ICICI Bank",
+   "name": "Amazon Pay",
+   "network": "Visa",
+   "color": "#F37E20",
+   "baseBps": 100,
+   "rules": [
+    {
+     "label": "3% on Amazon (5% with Prime)",
+     "rateBps": 300,
+     "merchants": [
+      "amazon"
+     ]
+    }
+   ],
+   "caps": {},
+   "excludedCategories": [
+    "fuel"
+   ],
+   "excludedMcc": [
+    [
+     6540,
+     6540
+    ]
+   ],
+   "milestones": [],
+   "forexMarkupBps": 350,
+   "annualFee": 0,
+   "feeWaiverSpend": 0,
+   "rupayOnUpi": false,
+   "lastVerified": "2026-12-07",
+   "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card/amazon-pay-credit-card"
+  },
+  {
+   "id": "icici-coral-rupay",
+   "bank": "ICICI Bank",
+   "name": "Coral (RuPay)",
+   "network": "RuPay",
+   "color": "#F37E20",
+   "baseBps": 50,
+   "rules": [],
+   "caps": {},
+   "excludedCategories": [
+    "Fuel"
+   ],
+   "excludedMcc": [
+    [
+     6540,
+     6540
+    ]
+   ],
+   "milestones": [
+    {
+     "spend": 200000,
+     "bonus": 500,
+     "period": "year"
+    }
+   ],
+   "forexMarkupBps": 350,
+   "annualFee": 500,
+   "feeWaiverSpend": 150000,
+   "rupayOnUpi": true,
+   "lastVerified": "unverified-draft",
+   "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card/coral-rupay-card",
+   "fuel": {
+    "min": 400,
+    "max": 5000,
+    "surchargeBps": 100
+   }
+  },
+  {
+   "id": "amex-mrcc",
+   "bank": "American Express",
+   "name": "Membership Rewards",
+   "network": "Amex",
+   "color": "#016FD0",
+   "baseBps": 100,
+   "rules": [],
+   "caps": {},
+   "excludedCategories": [
+    "Fuel",
+    "Bills"
+   ],
+   "excludedMcc": [
+    [
+     6540,
+     6540
+    ]
+   ],
+   "milestones": [
+    {
+     "spend": 20000,
+     "bonus": 500,
+     "period": "month"
+    }
+   ],
+   "forexMarkupBps": 350,
+   "annualFee": 4500,
+   "feeWaiverSpend": 150000,
+   "rupayOnUpi": false,
+   "lastVerified": "unverified-draft",
+   "sourceUrl": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/",
+   "fuel": {
+    "min": 400,
+    "max": 5000,
+    "surchargeBps": 100
+   }
+  },
+  {
+   "id": "idfc-first-select",
+   "bank": "IDFC FIRST Bank",
+   "name": "Select",
+   "network": "Visa",
+   "color": "#9C1D26",
+   "baseBps": 38,
+   "rules": [
+    {
+     "label": "10X on dining, travel",
+     "rateBps": 125,
+     "categories": [
+      "Food",
+      "Travel"
+     ]
+    }
+   ],
+   "caps": {},
+   "excludedCategories": [
+    "Fuel",
+    "Bills"
+   ],
+   "excludedMcc": [
+    [
+     6540,
+     6540
+    ]
+   ],
+   "milestones": [],
+   "forexMarkupBps": 350,
+   "annualFee": 0,
+   "feeWaiverSpend": 0,
+   "rupayOnUpi": false,
+   "lastVerified": "unverified-draft",
+   "sourceUrl": "https://idfcfirstbank.com/content/idfcfirstbank/en/credit-card/select.html",
+   "fuel": {
+    "min": 400,
+    "max": 5000,
+    "surchargeBps": 100
+   }
+  },
+  {
+   "id": "tata-neu-hdfc-rupay",
+   "bank": "HDFC Bank",
+   "name": "Tata Neu Plus (RuPay)",
+   "network": "RuPay",
+   "color": "#3D2A71",
+   "baseBps": 100,
+   "rules": [
+    {
+     "label": "2% on Tata brands",
+     "rateBps": 200,
+     "merchants": [
+      "tata",
+      "bigbasket",
+      "croma",
+      "1mg",
+      "westside",
+      "tata cliq",
+      "titan",
+      "air india"
+     ]
+    }
+   ],
+   "caps": {},
+   "excludedCategories": [
+    "Fuel",
+    "Bills"
+   ],
+   "excludedMcc": [
+    [
+     6540,
+     6540
+    ]
+   ],
+   "milestones": [],
+   "forexMarkupBps": 350,
+   "annualFee": 499,
+   "feeWaiverSpend": 100000,
+   "rupayOnUpi": true,
+   "lastVerified": "unverified-draft",
+   "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card/value-chart",
+   "fuel": {
+    "min": 400,
+    "max": 5000,
+    "surchargeBps": 100
+   }
+  },
+  {
+   "id": "yes-kiwi-rupay",
+   "bank": "YES Bank",
+   "name": "Kiwi (RuPay)",
+   "network": "RuPay",
+   "color": "#6C2BD9",
+   "baseBps": 150,
+   "rules": [],
+   "caps": {},
+   "excludedCategories": [
+    "Fuel",
+    "Bills"
+   ],
+   "excludedMcc": [
+    [
+     6540,
+     6540
+    ]
+   ],
+   "milestones": [],
+   "forexMarkupBps": 350,
+   "annualFee": 0,
+   "feeWaiverSpend": 0,
+   "rupayOnUpi": true,
+   "lastVerified": "unverified-draft",
+   "sourceUrl": "https://gokiwi.in/"
+  }
+ ]
+}
